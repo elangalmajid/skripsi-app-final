@@ -19,6 +19,7 @@ CLASSES = ["Dark", "Green", "Light", "Medium"]  # urutan sama dengan fine-tune
 NUM_CLASSES = len(CLASSES)
 IMG_SIZE = 224
 FINETUNED_PATH = "mobilevig_finetuned_clean.pth"
+# FINETUNED_PATH = "m_MobileViG_s_50_epoch_0_d.pth"
 
 DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 INCEPTION_H5_PATH = "model_Inception.h5"
